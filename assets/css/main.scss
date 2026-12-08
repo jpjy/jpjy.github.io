@@ -41,3 +41,32 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+.paper-citation {
+  margin-bottom: 1.5em;
+
+  summary {
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  &__source {
+    margin: 0.5em 0;
+    font-size: 0.85em;
+  }
+
+  pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+.paper-figure > a {
+  min-width: 0;
+  max-width: 100%;
+
+  img {
+    display: block;
+    height: auto;
+  }
+}

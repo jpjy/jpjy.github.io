@@ -1,0 +1,5 @@
+{{ include.paper.byline }}<br>
+{% if include.paper.status %}{{ include.paper.status | escape }}{% if include.paper.venue %} {% endif %}{% endif %}
+{% if include.paper.venue %}<em>{{ include.paper.venue | escape }}</em>{% endif %}
+{%- if include.paper.year %}, {{ include.paper.year }}{% endif %}
+{% if include.paper.equal_contribution %}(These authors contributed equally){% endif %}

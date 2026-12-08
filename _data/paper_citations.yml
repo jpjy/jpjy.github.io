@@ -1,0 +1,47 @@
+invisible-prompts: |
+  @inproceedings{xiong2025invisible,
+    title={Invisible Prompts, Visible Threats: Malicious Font Injection in External Resources for Large Language Models},
+    author={Xiong*, Junjie and Zhu*, Changjia and Lin, Shuhang and Zhang, Chong and Zhang, Yongfeng and Liu, Yao and Li, Lingyao},
+    booktitle={(EMNLP Findings 2025) Proceedings of the Conference on Empirical Methods in Natural Language Processing},
+    year={2025}
+  }
+guardians-and-offenders: |
+  @article{zhang2025guardians,
+    title={Guardians and Offenders: A Survey on Harmful Content Generation and Safety Mitigation},
+    author={Zhang*, Chi and Zhu*, Changjia and Xiong*, Junjie and Xu*, Xiaoran and Li, Lingyao and Liu, Yao and Lu, Zhuo},
+    journal={arXiv preprint arXiv:2508.05775},
+    year={2025}
+  }
+social-media-information-integrity: |
+  @article{xiong2026large,
+    title={Large Language Models and Social Media Information Integrity: Opportunities, Challenges, and Research Directions},
+    author={Xiong, Junjie and Jiang, Zhengyuan and Xu, Xiaoran and Zhang, Chi and Zhu, Changjia and Wang, Ning and Wei, Mingkui and Lu, Zhuo and Liu, Yao and Li, Lingyao},
+    journal={ACM Computing Surveys},
+    volume={58},
+    number={16},
+    pages={1--36},
+    year={2026},
+    publisher={ACM, New York, NY}
+  }
+llm-peer-review: |
+  @article{zhu2025your,
+    title={When your reviewer is an llm: Biases, divergence, and prompt injection risks in peer review},
+    author={Zhu*, Changjia and Xiong*, Junjie and Ma*, Renkai and Lu, Zhicong and Liu, Yao and Li, Lingyao},
+    journal={arXiv preprint arXiv:2509.09912},
+    year={2025}
+  }
+cognition: |
+  @inproceedings{wang2026cognition,
+    title={{COGNITION}: From Evaluation to Defense against Multimodal {LLM} {CAPTCHA} Solvers},
+    author={Wang, Junyu and Zhu, Changjia and Zhou, Yuanbo and Li, Lingyao and He, Xu and Wei, Mingkui and Xiong, Junjie},
+    booktitle={35th USENIX Security Symposium (USENIX Security 26)},
+    pages={2345--2363},
+    year={2026}
+  }
+wild: |
+  @inproceedings{zhu2026wild,
+    title={WILD Attack: Stealthy Undermining of Wi-Fi-Based Geolocation Through Remote Crowdsourced Data Injection},
+    author={Zhu, Changjia and Han, Xiao and Gera, Parush and Lu, Zhuo and Neal, Tempestt and Liu, Yao},
+    booktitle={35th USENIX Security Symposium (Security '26)},
+    year={2026}
+  }

@@ -1,0 +1,5 @@
+{% assign paper = site.pages | where: 'paper_id', include.id | first %}
+<p>
+  <strong>[{{ paper.label | escape }}] <a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></strong><br>
+  {% include paper-byline.html paper=paper %}
+</p>

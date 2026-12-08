@@ -1,0 +1,37 @@
+---
+layout: single
+---
+
+<p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+
+<p>{% include paper-byline.html paper=page %}</p>
+
+<p>
+  <a class="btn btn--primary" href="{{ page.paper_url | escape }}">{{ page.paper_label | default: 'Paper' | escape }}</a>
+  {% if page.preprint_url %}<a class="btn" href="{{ page.preprint_url | escape }}">Preprint</a>{% endif %}
+  {% if page.pdf_url %}<a class="btn" href="{{ page.pdf_url | escape }}">PDF</a>{% endif %}
+</p>
+
+{% assign bibtex = site.data.paper_citations[page.paper_id] %}
+<details class="paper-citation">
+  <summary>BibTeX</summary>
+  <p class="paper-citation__source">{{ page.bibtex_note | default: 'Exported from Google Scholar.' | escape }}</p>
+  <pre><code>{{ bibtex | escape }}</code></pre>
+  <button type="button" class="btn" data-copy-bibtex hidden>Copy BibTeX</button>
+  <a class="btn" href="data:application/x-bibtex;charset=utf-8,{{ bibtex | url_encode | replace: '+', '%20' }}" download="{{ page.paper_id | escape }}.bib">Download .bib</a>
+  <span role="status" data-bibtex-status></span>
+</details>
+<script src="{{ '/assets/js/paper-citation.js' | relative_url }}" defer></script>
+
+<h2>Abstract</h2>
+{{ content }}
+
+{% if page.figure %}
+  {% assign figure_url = page.figure.path | relative_url %}
+  <figure class="paper-figure">
+    <a href="{{ figure_url }}">
+      <img src="{{ figure_url }}" alt="{{ page.figure.alt | escape }}" width="{{ page.figure.width }}" height="{{ page.figure.height }}" loading="lazy" decoding="async">
+    </a>
+    <figcaption>{{ page.figure.caption | escape }} <a href="{{ page.figure.source | escape }}">{{ page.figure.source_label | default: 'Source' | escape }}</a></figcaption>
+  </figure>
+{% endif %}
