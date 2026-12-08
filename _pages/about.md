@@ -32,6 +32,8 @@ My work studies the security risks and misuse of modern AI systems and large-sca
 
 ## News
 
+- **[Dec 2026]** Our survey on harmful content generation and safety mitigation in large language models was accepted for publication in *ACM Transactions on Intelligent Systems and Technology*.
+
 - **[Aug 2026]** Our survey work about LLM on Social Media Information Integrity was accepted to *ACM Computing Surveys*.
 
 - **[Jun 2026]** Our paper *COGNITION: From Evaluation to Defense against Multimodal LLM CAPTCHA Solvers* was accepted to *USENIX Security 2026*.
