@@ -33,7 +33,7 @@ Junyu Wang, <u>Changjia Zhu</u>, Yuanbo Zhou, Lingyao Li, Xu He, Mingkui Wei, Ju
 *USENIX Security 2026*
 
 **[EMNLP '25] [Invisible Prompts, Visible Threats: Malicious Font Injection in External Resources for Large Language Models](https://aclanthology.org/2025.findings-emnlp.376/)**  
-Junjie Xiong<sup>&#42;</sup>, <u>Changjia Zhu</u><sup>&#42;</sup>, Shuhang Lin, Chong Zhang, Yongfeng Zhang, Yao Liu, Lingyao Li  
+Junjie Xiong<sup>&#42;</sup>, <u>Changjia Zhu</u><sup>&#42;</sup>, Shuhang Lin<sup>&#42;</sup>, Chong Zhang, Yongfeng Zhang, Yao Liu, Lingyao Li  
 *EMNLP 2025 Findings* (These authors contributed equally)
 
 **[Under review] [When Your Reviewer is an LLM: Biases, Divergence, and Prompt Injection Risks](https://arxiv.org/abs/2509.09912)**  
@@ -41,7 +41,7 @@ Junjie Xiong<sup>&#42;</sup>, <u>Changjia Zhu</u><sup>&#42;</sup>, Shuhang Lin, 
 Under Review, 2025
 
 **[TIST] Guardians and Offenders: Survey on Harmful Content Generation and Safety Mitigation of LLM**  
-Chi Zhang<sup>&#42;</sup>, <u>Changjia Zhu</u><sup>&#42;</sup>, Junjie Xiong, Xiaoran Xu, Lingyao Li, Yao Liu, Zhuo Lu  
+Chi Zhang<sup>&#42;</sup>, <u>Changjia Zhu</u><sup>&#42;</sup>, Junjie Xiong<sup>&#42;</sup>, Xiaoran Xu<sup>&#42;</sup>, Lingyao Li, Yao Liu, Zhuo Lu  
 Accepted for publication in *ACM Transactions on Intelligent Systems and Technology* (These authors contributed equally)
 
 **[CSUR '26] [Large Language Models and Social Media Information Integrity: Opportunities, Challenges, and Research Directions](https://dl.acm.org/doi/10.1145/3839233)**  
